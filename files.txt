@@ -1,0 +1,14 @@
+# Lista de arquivos do KolibriOS para OpenComputers
+# Caminhos relativos a /kolibri/ (linhas com # são ignoradas)
+init.lua
+boot.lua
+klog.lua
+desktop.lua
+gui/buffer.lua
+gui/wm.lua
+apps/processes.lua
+apps/snake.lua
+apps/mine.lua
+apps/pong.lua
+apps/fifteen.lua
+apps/themes.lua
