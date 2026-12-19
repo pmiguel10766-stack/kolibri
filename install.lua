@@ -6,7 +6,7 @@
 -- Uso no OpenOS:  lua install.lua
 
 -- >>> Troque pelo endereço do seu repositório (pasta que contém files.txt) <<<
-local BASE_URL = "https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/kolibri/"
+local BASE_URL = "https://raw.githubusercontent.com/pmiguel10766-stack/kolibri/main/"
 
 local DEST = "/kolibri/"
 
